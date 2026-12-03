@@ -1,4 +1,4 @@
-'2026':
+'2027':
 - - Home
   - /
 - - Submission
@@ -13,6 +13,21 @@
   - /pc/
 - - Past Editions
   - /past/
+'2026':
+- - Home
+  - /2026/
+- - Submission
+  - /2026/submission/
+- - Program
+  - /2026/program/
+- - Registration
+  - /2026/registration/
+- - Keynote
+  - /2026/keynote/
+- - Program Committee
+  - /2026/pc/
+- - Past Editions
+  - /2026/past/
 '2025':
 - - Home
   - /2025/

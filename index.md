@@ -1,11 +1,11 @@
 ---
 layout: default
 title: Home
-edition: '2026'
+edition: '2027'
 permalink: /
 ---
 
-The fifth workshop on Automotive Cyber Security (ACSW) will be organized in conjunction with IEEE EuroS&P 2026. The workshop will take place on **July 10, 2026 (post-conference workshop)** in Lisbon, Portugal. This edition of the workshop include keynote speakers, discussion panels, and tutorials.
+The sixth workshop on Automotive Cyber Security (ACSW) will be organized in conjunction with IEEE EuroS&P 2027. The workshop will take place on **July 9, 2027 (post-conference workshop)** in Madrid, Spain. This edition of the workshop includes keynote speakers, discussion panels, and tutorials.
 
 ## Call for Papers
 
@@ -40,8 +40,11 @@ Following the requests from the authors from the different iterations of the wor
 
 ## Important Dates
 
+All deadlines are Anywhere on Earth (AoE).
+
 |  |  |
 | --- | --- |
-| Submission deadline for papers: | March 19, 2026 AoE [FIRM] ~~March 12, 2026 AoE~~ |
-| Notification to the authors: | April 17, 2026 |
-| Workshop date: | July 10, 2026 |
+| Submission deadline for papers: | [TBD], 2027 AoE |
+| Notification to the authors: | [TBD], 2027 |
+| Camera-ready deadline: | April 8, 2027 [FIRM] |
+| Workshop date: | July 9, 2027 |

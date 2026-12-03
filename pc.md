@@ -1,25 +1,25 @@
 ---
 layout: default
 title: Program Committee
-edition: '2026'
+edition: '2027'
 permalink: /pc/
 ---
 
-## Program Commitee
-
 ## Program Chairs
-
-[Dario Stabili](mailto:dario.stabili@unimore.it), Department of Engineering "Enzo Ferrari", University of Modena and Reggio Emilia, Italy
 
 [Tatsuya Mori](mailto:mori@nsl.cs.waseda.ac.jp), Department of Communication and Computer Engineering, Waseda University, Japan
 
-[Pal-Stefan Murvay](mailto:pal-stefan.murvay@aut.upt.ro), Faculty of Automation and Computers, Politehnica University of Timișoara, Romania
-
-## Publicity Chair
+[Alessandro Brighente](mailto:alessandro.brighente@unipd.it), Department of Mathematics, University of Padova, Italy
 
 [Giovanni Gambigliani Zoccoli](mailto:giovanni.gambiglianizoccoli@unimore.it), Department of Engineering "Enzo Ferrari", University of Modena and Reggio Emilia, Italy
 
+
 ## Technical Program Committee
+
+To be announced.
+
+{% comment %}
+TPC 2026 — da confermare per il 2027, poi spostare fuori dal commento:
 
 - Daniele Antonioli, EURECOM, France
 - Alessandro Brighente, University of Padova, Italy
@@ -40,3 +40,4 @@ permalink: /pc/
 - Takeshi Sugawara, The University of Electro-Communications, Japan
 - Kentaro Yoshioka, Keio University, Japan
 - Takami Sato, Keio University, Japan
+{% endcomment %}
