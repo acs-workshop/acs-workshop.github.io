@@ -11,6 +11,8 @@ permalink: /submission/
 
 All submissions will undergo a double-blind reviewing process, so authors must make sure that initial submissions do not contain information that might reveal their identity (e.g., author names, affiliations, email addresses or obvious self references). It is the author's responsibility to ensure that their anonymity is preserved when citing their own work. Failures to adhere to these requirements can be grounds for rejection.
 
+The chairs check anonymity right after the submission deadline. Authors of a paper that breaks anonymity are asked to fix it by **March 5, 2027 (AoE)**, before papers are assigned to reviewers. Papers that are not fixed by then are rejected without review.
+
 ### Submission and Proceedings
 
 Papers must be submitted electronically, in PDF format, through the [HotCRP platform](https://hotcrp-acsw.wl.ing.unimore.it/).
