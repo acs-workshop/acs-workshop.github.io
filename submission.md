@@ -14,7 +14,7 @@ All submissions will undergo a double-blind reviewing process, so authors must m
 ### Submission and Proceedings
 
 Papers must be submitted electronically, in PDF format, through the [HotCRP platform](https://hotcrp-acsw.wl.ing.unimore.it/).
-Accepted papers will be published through IEEE Xplore in a volume accompanying the main IEEE EuroS&P 2027 proceedings. Authors may choose to have their paper excluded from the proceedings by selecting the "Outside Proceedings" topic in the submission site. At least one author for each accepted paper is expected to register and participate in the workshop for presentation.
+Accepted papers will be published through IEEE Xplore in a volume accompanying the main IEEE EuroS&P 2027 proceedings. Authors may choose to have their paper excluded from the proceedings by selecting the "Outside Proceedings" in the submission site. At least one author for each accepted paper is expected to register and participate in the workshop for presentation.
 All submissions considered for inclusion in the proceedings must contain an original contribution and should not be concurrently submitted to other workshops, conferences, or journals. These requirements are relaxed for papers which will not be included in the proceedings.
 
 ### Page Limit and Formatting
