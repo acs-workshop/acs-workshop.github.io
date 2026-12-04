@@ -17,26 +17,28 @@ The goal of the Automotive Cyber Security Workshop is to bring together research
 
 All papers discussing security and privacy issues of modern vehicles are welcome for submission. ACSW particularly welcomes papers focusing on the security of communication networks found inside and outside the modern vehicles, on the privacy issues related to modern infotainment systems, and on the forensic analysis of modern vehicle components. Topics of interest include, but are not limited to, the following:
 
-- Hardware security and privacy in automotive components
+- Secure and privacy-preserving in-vehicle communication protocols (CAN, CAN FD, CAN XL, Automotive Ethernet)
+- Intrusion detection and prevention for automotive systems
+- Hardware security and privacy of automotive components
+- Firmware analysis, reverse engineering and vulnerability assessment of ECUs and proprietary protocols
+- Security of perception, sensor fusion and planning in automated driving (e.g., sensor spoofing, adversarial machine learning)
+- Secure V2V and V2X communication and Cooperative Intelligent Transportation Systems (C-ITS)
+- Security of EV charging, OTA updates and other automotive-related infrastructures
+- Lightweight and post-quantum cryptography for automotive platforms
+- Privacy-preserving applications and infotainment privacy in modern vehicles
 - Forensic analysis of automotive components
-- Firmware analysis and vulnerability assessment in automotive contexts
-- Reverse engineering of automotive components and proprietary protocols
-- Privacy-preserving applications in modern vehicles
-- Secure and privacy-preserving communications for in-vehicle communication protocols
-- Intrusion detection and prevention systems for automotive systems
-- Replication and Reproduction of security and privacy-preserving solutions for automotive systems
-- Secure and privacy-preserving communications for Vehicle-to-Vehicle (V2V) and Vehicle-to-Everything (V2X) applications
-- Secure and privacy-preserving applications in Cooperative Intelligent Transportation Systems (C-ITS)
-- Security and privacy for automotive-related infrastructures
-- Security and privacy in automotive-related industries
-- Vulnerability assessment and attack simulations of automotive systems
+- Threat analysis and risk assessment (TARA), security engineering and compliance (e.g., ISO/SAE 21434, UN R155/R156)
+- Attack simulation, testbeds and datasets for automotive security
+- Replication and reproduction of automotive security and privacy solutions
+
 
 Following the requests from the authors from the different iterations of the workshop, the Automotive Cyber Security Workshop will offer the following submission tracks:
 
-- Outside Proceedings: papers submitted in this track will undergo the peer-review process for acceptance and presentation at the workshop but they won't be included in the proceedings of the workshop;
-- Replication + Reproduction: studies that confirm, challenge, or clarify the findings of previous research. Papers submitted in this track must include the prefix "R+R:" in their title and will be subject to the same rigorous scientific standards as other technical paper submissions. They will undergo full program committee review, be included in the proceedings, and have to be presented during the technical program of the conference. We distinguish between regular submissions and R+R studies to better distinguish between the expected results and advancements to the state-of-the-art of the different submissions. However, papers submitted in this track must go beyond merely re-running the original artifacts or re-implementing existing methods. We are seeking contributions that not only replicate previous studies but also critically analyze, refine, and expand upon their findings and limitations
-- Regular Full: papers submitted as *full* submissions to the workshop
-- Regular Short: papers submitted as *short* submissions to the workshop
+- **Regular Full**: novel and mature research, up to 10 pages.
+- **Regular Short**: work in progress, position papers, industry experience reports and early ideas, up to 6 pages. Authors select the Short track in the submission form.
+- **R+R (Replication and Reproduction)**: studies that confirm, challenge or clarify previous findings, up to 10 pages, with the title prefix "R+R:". They receive full TPC review, appear in the proceedings and must be presented. They must go beyond re-running artifacts and critically analyze, refine and extend the original findings.
+- **Outside Proceedings**: papers that are peer reviewed and presented, but not included in the proceedings.
+
 
 ## Important Dates
 
@@ -44,7 +46,7 @@ All deadlines are Anywhere on Earth (AoE).
 
 |  |  |
 | --- | --- |
-| Submission deadline for papers: | [TBD], 2027 AoE |
-| Notification to the authors: | [TBD], 2027 |
-| Camera-ready deadline: | April 8, 2027 [FIRM] |
-| Workshop date: | July 9, 2027 |
+| Submission deadline for papers: | March 4th, 2027 AoE |
+| Notification to the authors: | April 1st, 2027 |
+| Camera-ready deadline: | April 8th, 2027 [FIRM] |
+| Workshop date: | July 9th, 2027 |

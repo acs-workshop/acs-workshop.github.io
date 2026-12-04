@@ -14,6 +14,12 @@ permalink: /pc/
 [Giovanni Gambigliani Zoccoli](mailto:giovanni.gambiglianizoccoli@unimore.it), Department of Engineering "Enzo Ferrari", University of Modena and Reggio Emilia, Italy
 
 
+## Steering Committee
+
+[Dario Stabili](mailto:dario.stabili@unimore.it), University of Modena and Reggio Emilia, Italy
+[Pal-Stefan Murvay](mailto:pal-stefan.murvay@aut.upt.ro), Politehnica University of Timișoara, Romania
+
+
 ## Technical Program Committee
 
 To be announced.
