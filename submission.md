@@ -28,15 +28,22 @@ We accept four types of submissions:
 
 Submitted papers must be written in English and must be typeset in LaTeX in A4 format using the IEEE EuroS&P conference proceeding template ([eurosp-2027-template](https://eurosp2027.ieee-security.org/eurosp2027-template.zip)) while adhering to the guidelines of the main conference.
 
+
+### Open science and proactive prevention of harm
+
+ACSW adopts the proactive prevention of harm of IEEE EuroS&P 2027 [https://eurosp2027.ieee-security.org/cfp.html](https://eurosp2027.ieee-security.org/cfp.html).
+
+- **Open science.** Authors are expected to make the code, data and other artifacts needed to reproduce their results available where possible, and to include a short *data availability statement* that says how artifacts will be shared or why they cannot be.
+- **Prevention of harm.** Authors must consider the potential harms of their research and of its publication, and discuss them in the body of the paper.
+- **Responsible disclosure and ethics.** Papers on vulnerabilities in real vehicles, components or services should describe the responsible disclosure process. Papers involving human subjects should describe the ethical review.
+
 ### Usage of AI in paper submission and review process
 
 ACSW adopts the AI guidelines of IEEE EuroS&P 2027 [https://eurosp2027.ieee-security.org/cfp.html](https://eurosp2027.ieee-security.org/cfp.html).
 
-- **Authors**
-Generative AI may be used, including for content such as text, figures and code, provided that its use is disclosed in the acknowledgments. The disclosure names the AI system and the sections concerned, with a brief explanation of how it was used. Use limited to editing and grammar does not need to be disclosed. Authors remain fully responsible for the content of their paper, including its correctness and its references.
+- **Authors.** Generative AI may be used, including for content such as text, figures and code, provided that its use is disclosed in the acknowledgments. The disclosure names the AI system and the sections concerned, with a brief explanation of how it was used. Use limited to editing and grammar does not need to be disclosed. Authors remain fully responsible for the content of their paper, including its correctness and its references.
 
-- **Reviewers**
-Following the IEEE Reviewer Policy, reviewers must not use AI tools to generate or draft reviews. This includes polishing the text of a review. Reviewers must not upload any part of a submission to external AI services, as this breaks review confidentiality.
+- **Reviewers.** Following the IEEE Reviewer Policy, reviewers must not use AI tools to generate or draft reviews. This includes polishing the text of a review. Reviewers must not upload any part of a submission to external AI services, as this breaks review confidentiality.
 ACSW does not desk reject papers on the basis of automated AI-detection tools. Suspected undisclosed AI use and fabricated references are assessed by the reviewers and discussed by the chairs before any decision.
 
 
