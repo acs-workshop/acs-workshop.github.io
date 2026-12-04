@@ -49,6 +49,22 @@ ACSW adopts the AI guidelines of IEEE EuroS&P 2027 [https://eurosp2027.ieee-secu
 ACSW does not desk reject papers on the basis of automated AI-detection tools. Suspected undisclosed AI use and fabricated references are assessed by the reviewers and discussed by the chairs before any decision.
 
 
+### Conflicts of interest
+
+ACSW follows the conflict-of-interest policy of [IEEE EuroS&P 2027](https://eurosp2027.ieee-security.org/cfp.html).
+
+During submission, HotCRP will request information about conflicts of interest of the paper's authors with program committee (PC) members, including the program chairs. It is the full responsibility of all authors of a paper to identify all and only their potential conflict-of-interest PC members, according to the following definition. A paper author has a conflict of interest with a PC member when and only when one or more of the following conditions holds:
+
+1. The PC member is a co-author of the paper.
+2. The PC member has been a co-worker in the same company or university within the past two years.
+3. The PC member has been a collaborator within the past two years.
+4. The PC member is or was the author's primary thesis advisor or advisee, no matter how long ago.
+5. The PC member is a relative or close personal friend of the author.
+
+For any other situation where the authors feel they have a conflict with a PC member, they must explain the nature of the conflict to the program chairs, who will mark the conflict if appropriate. The program chairs will review declared conflicts. Papers with incorrect or incomplete conflict of interest information as of the submission closing time are subject to immediate rejection. Because it would not be possible to handle conflicts of interest retroactively, changes to the author list are not permitted after submission.
+
+**Papers co-authored by the organizers.** Each program chair may submit at most one paper. It is declared as a conflict and handled entirely by the other chairs, from reviewer assignment to the final decision.
+
 ### Presentation
 
 Authors are responsible for obtaining appropriate publication clearances. One of the authors of the accepted paper is expected to present the paper at the conference workshop. Submissions received after the submission deadline or failing to conform to the submission guidelines risk rejection without review.
