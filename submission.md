@@ -11,12 +11,22 @@ permalink: /submission/
 
 All submissions will undergo a double-blind reviewing process, so authors must make sure that initial submissions do not contain information that might reveal their identity (e.g., author names, affiliations, email addresses or obvious self references). It is the author's responsibility to ensure that their anonymity is preserved when citing their own work. Failures to adhere to these requirements can be grounds for rejection.
 
-The chairs check anonymity right after the submission deadline. Authors of a paper that breaks anonymity are asked to fix it by **March 5, 2027 (AoE)**, before papers are assigned to reviewers. Papers that are not fixed by then are rejected without review.
+Acknowledgments must also be anonymized: omit funding details, project names and names of colleagues that could reveal the authors' identity. The disclosure of generative AI use remains in the acknowledgments, as it does not identify the authors. Full acknowledgments can be restored in the camera-ready version.
+
+The cha### Review process
+
+All submissions will undergo a double-blind reviewing process. […frasi esistenti sull'anonimato…] Acknowledgments must also be anonymized: omit funding details, project names and names of colleagues that could reveal the authors' identity. The disclosure of generative AI use remains in the acknowledgments, as it does not identify the authors. Full acknowledgments can be restored in the camera-ready version.
+
+The chairs check anonymity right after the submission deadline. […paragrafo del 5 marzo…]
+
+Each paper receives three reviews […paragrafo nuovo sul review process…]irs check anonymity right after the submission deadline. Authors of a paper that breaks anonymity are asked to fix it by **March 5, 2027 (AoE)**, before papers are assigned to reviewers. Papers that are not fixed by then are rejected without review.
+
+Each paper receives three reviews from the Technical Program Committee, and a fourth reviewer is added when the first three do not converge. Papers with fixable flaws may be accepted conditionally, in which case a chair checks the requested changes before the camera-ready deadline. Reviewers may recommend accepting a Regular Full submission as a short paper when that fits its maturity.
 
 ### Submission and Proceedings
 
 Papers must be submitted electronically, in PDF format, through the [HotCRP platform](https://hotcrp-acsw.wl.ing.unimore.it/).
-Accepted papers will be published through IEEE Xplore in a volume accompanying the main IEEE EuroS&P 2027 proceedings. Authors may choose to have their paper excluded from the proceedings by selecting the "Outside Proceedings" in the submission site. At least one author for each accepted paper is expected to register and participate in the workshop for presentation.
+Accepted papers will be published through IEEE Xplore in a volume accompanying the main IEEE EuroS&P 2027 proceedings. Authors may choose to have their paper excluded from the proceedings by selecting the "Outside Proceedings" in the submission site. At least one author of each accepted paper must register and present the paper in person at the workshop.
 All submissions considered for inclusion in the proceedings must contain an original contribution and should not be concurrently submitted to other workshops, conferences, or journals. These requirements are relaxed for papers which will not be included in the proceedings.
 
 ### Page Limit and Formatting
@@ -35,7 +45,7 @@ Submitted papers must be written in English and must be typeset in LaTeX in A4 f
 
 ACSW adopts the proactive prevention of harm of IEEE EuroS&P 2027 [https://eurosp2027.ieee-security.org/cfp.html](https://eurosp2027.ieee-security.org/cfp.html).
 
-- **Open science.** Authors are expected to make the code, data and other artifacts needed to reproduce their results available where possible, and to include a short *data availability statement* that says how artifacts will be shared or why they cannot be.
+- **Open science.** We encourage the authors to make the code, data and other artifacts needed to reproduce their results available where possible, and to include a short *data availability statement* that says how artifacts will be shared or why they cannot be.
 - **Prevention of harm.** Authors must consider the potential harms of their research and of its publication, and discuss them in the body of the paper.
 - **Responsible disclosure and ethics.** Papers on vulnerabilities in real vehicles, components or services should describe the responsible disclosure process. Papers involving human subjects should describe the ethical review.
 
@@ -63,8 +73,8 @@ During submission, HotCRP will request information about conflicts of interest o
 
 For any other situation where the authors feel they have a conflict with a PC member, they must explain the nature of the conflict to the program chairs, who will mark the conflict if appropriate. The program chairs will review declared conflicts. Papers with incorrect or incomplete conflict of interest information as of the submission closing time are subject to immediate rejection. Because it would not be possible to handle conflicts of interest retroactively, changes to the author list are not permitted after submission.
 
-**Papers co-authored by the organizers.** Each program chair may submit at most one paper. It is declared as a conflict and handled entirely by the other chairs, from reviewer assignment to the final decision.
+Chairs and TPC members with a conflict have no access to the reviews or the discussion of that paper, and take no part in its decision.
 
 ### Presentation
 
-Authors are responsible for obtaining appropriate publication clearances. One of the authors of the accepted paper is expected to present the paper at the conference workshop. Submissions received after the submission deadline or failing to conform to the submission guidelines risk rejection without review.
+Authors are responsible for obtaining appropriate publication clearances. Submissions received after the submission deadline or failing to conform to the submission guidelines risk rejection without review.
