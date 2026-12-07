@@ -13,13 +13,7 @@ All submissions will undergo a double-blind reviewing process, so authors must m
 
 Acknowledgments must also be anonymized: omit funding details, project names and names of colleagues that could reveal the authors' identity. The disclosure of generative AI use remains in the acknowledgments, as it does not identify the authors. Full acknowledgments can be restored in the camera-ready version.
 
-The cha### Review process
-
-All submissions will undergo a double-blind reviewing process. […frasi esistenti sull'anonimato…] Acknowledgments must also be anonymized: omit funding details, project names and names of colleagues that could reveal the authors' identity. The disclosure of generative AI use remains in the acknowledgments, as it does not identify the authors. Full acknowledgments can be restored in the camera-ready version.
-
-The chairs check anonymity right after the submission deadline. […paragrafo del 5 marzo…]
-
-Each paper receives three reviews […paragrafo nuovo sul review process…]irs check anonymity right after the submission deadline. Authors of a paper that breaks anonymity are asked to fix it by **March 5, 2027 (AoE)**, before papers are assigned to reviewers. Papers that are not fixed by then are rejected without review.
+The chairs check anonymity right after the submission deadline. Authors of a paper that breaks anonymity are asked to fix it by **March 5, 2027 (AoE)**, before papers are assigned to reviewers. Papers that are not fixed by then are rejected without review.
 
 Each paper receives three reviews from the Technical Program Committee, and a fourth reviewer is added when the first three do not converge. Papers with fixable flaws may be accepted conditionally, in which case a chair checks the requested changes before the camera-ready deadline. Reviewers may recommend accepting a Regular Full submission as a short paper when that fits its maturity.
 
